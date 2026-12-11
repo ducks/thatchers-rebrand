@@ -1,0 +1,1 @@
+document.querySelector('[data-mono]')?.addEventListener('click',e=>{const on=document.body.classList.toggle('mono');e.currentTarget.setAttribute('aria-pressed',String(on));});document.querySelector('[data-print]')?.addEventListener('click',()=>window.print());

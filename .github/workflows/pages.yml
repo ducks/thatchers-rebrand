@@ -1,0 +1,38 @@
+name: Publish five brand concepts
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore licensed webfonts
+        env:
+          FONT_BUNDLE_KEY: ${{ secrets.FONT_BUNDLE_KEY }}
+        run: |
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -in licensed-fonts.tar.gz.enc -out "$RUNNER_TEMP/fonts.tar.gz" -pass env:FONT_BUNDLE_KEY
+          tar -xzf "$RUNNER_TEMP/fonts.tar.gz" -C .
+          rm "$RUNNER_TEMP/fonts.tar.gz"
+      - name: Build and check site
+        run: |
+          python3 scripts/build.py
+          python3 scripts/check.py
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

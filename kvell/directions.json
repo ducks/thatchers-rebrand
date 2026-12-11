@@ -1,0 +1,83 @@
+[
+  {
+    "id": "sunshine",
+    "name": "Everyday Sunshine",
+    "word": "kvell",
+    "tag": "Kvell yeah!",
+    "short": "A sunny little institution.",
+    "font": "Kyroh Bold",
+    "tone": "Rounded, generous, quietly peculiar.",
+    "rationale": "A tightly set lowercase wordmark makes the name feel like a familiar greeting. Broad mustard fields and chocolate lettering bring warmth without retreating into beige. The radiant little character is an occasional guest, not a compulsory mascot.",
+    "illustration": "Rounded silhouettes, open faces, and a few deliberately uneven rays. Broad shapes reproduce easily on a cup or a small stamp.",
+    "colors": [
+      "#E8BA75",
+      "#793B2D",
+      "#F5E9D2",
+      "#D66B39",
+      "#747B50"
+    ],
+    "labels": [
+      "Golden mustard",
+      "Chocolate",
+      "Warm cream",
+      "Burnt orange",
+      "Olive"
+    ],
+    "hero": "A little<br>something good.",
+    "note": "The strongest all-round neighborhood identity: friendly at a distance, expressive up close."
+  },
+  {
+    "id": "sweet",
+    "name": "Sweet & Sour",
+    "word": "KVELL",
+    "tag": "Take pleasure.",
+    "short": "A little sweet. A little unexpected.",
+    "font": "Kyroh Bold / uppercase",
+    "tone": "Expressive, assured, a little mischievous.",
+    "rationale": "A compact uppercase wordmark sits inside scalloped labels inspired by hotel stationery and bakery wrappers. Pink and oxblood do the heavy lifting; butter and tomato provide the interruption. It feels indulgent without treating coffee like a luxury ritual.",
+    "illustration": "Pastry personalities drawn with thick, continuous lines. The humor lives in posture and expression rather than costumes or elaborate scenes.",
+    "colors": [
+      "#E8A6AE",
+      "#792D39",
+      "#F2DF9B",
+      "#C94D32",
+      "#F5EFE2"
+    ],
+    "labels": [
+      "Dusty pink",
+      "Oxblood",
+      "Butter yellow",
+      "Tomato",
+      "Warm white"
+    ],
+    "hero": "Take<br>pleasure.",
+    "note": "The most expressive retail and bakery direction: memorable packaging, strong small-format labels."
+  },
+  {
+    "id": "morning",
+    "name": "Good Morning",
+    "word": "kvell",
+    "tag": "The good stuff.",
+    "short": "A brighter kind of everyday.",
+    "font": "Kyroh Medium",
+    "tone": "Brisk, sociable, unmistakably human.",
+    "rationale": "Kyroh Medium gives the signwriting a lighter, more open rhythm. Marigold and cobalt feel fresh and direct, with apricot used sparingly. Open frames and editorial line drawings make room for the people and little rituals around the coffee.",
+    "illustration": "Loose single-color drawings: two people, an unhurried table, a pleased face. Consistent round line endings keep the collection legible at small sizes.",
+    "colors": [
+      "#EAC747",
+      "#304D86",
+      "#F5EAD4",
+      "#D97949",
+      "#35332C"
+    ],
+    "labels": [
+      "Marigold",
+      "Cobalt",
+      "Cream",
+      "Apricot",
+      "Charcoal"
+    ],
+    "hero": "Good things.<br>Good company.",
+    "note": "The clearest storefront and workwear direction: energetic color, readable lettering, room to grow."
+  }
+]
