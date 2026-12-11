@@ -36,3 +36,5 @@ h1,h2,h3{overflow-wrap:anywhere}.section>*,.cover-bottom>*,.site-hero>*,.logo-gr
 .morning .hotcup>.logo,.morning .coldcup>.logo{font-size:3.5vw}
 .morning .wrap>.logo{font-size:1.8rem}
 @media(max-width:620px){.morning .hero-word .logo{font-size:23vw}.morning .primary-logo .logo{font-size:18vw}.morning .hotcup>.logo,.morning .coldcup>.logo{font-size:6.5vw}.morning .shop-sign .logo{font-size:14vw}.morning .apron .logo{font-size:1.6rem}.morning .ceramic .logo{font-size:1.9rem}.morning .site-hello h2{font-size:11vw}}
+
+img.drawing{object-fit:contain;height:auto;max-width:100%}.mono img.drawing{filter:grayscale(1)}

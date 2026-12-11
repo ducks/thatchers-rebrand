@@ -34,3 +34,7 @@ Pastime appears only as the coffee credit, without sharing Clubhouse branding.
 Next production work: choose a direction, commission actual facade measurements,
 proof small-format marks and garment embroidery, confirm menus/contact details,
 and prepare supplier-specific vector artwork with approved font outlines.
+
+## Generated character artwork
+
+Each direction now uses an original generated raster illustration: a coffee-drinking sun, an expressive croissant, and two café regulars. Transparent masters and prompts are in `assets/`. Typography remains Kyroh. These are conceptual illustrations; one-color print requires production separation.
