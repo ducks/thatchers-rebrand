@@ -30,3 +30,5 @@ project assets; keep them out of public source control and confirm web embedding
 rights before public deployment. The local preview uses the supplied webfonts.
 
 Before launch: supply location, hours, actual menu, contact details and photography.
+
+The Grounds Crew uniform system is shown on three original generated cartoon staff members. `assets/grounds-crew.png` is the transparent illustration; the prompt is stored alongside it. Garment and patch lettering in the generated image is conceptual, not final production typography.
