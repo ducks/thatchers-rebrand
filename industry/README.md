@@ -35,3 +35,5 @@ Before production: confirm direction, actual site dimensions, business details,
 menu, licensed type use, physical substrates and supplier proofs. Sample small
 embroidery and single-ink prints; convert approved lettering to vector outlines
 for suppliers. The mockups are not manufacturing specifications.
+
+Original generated cartoon staff illustrate the uniform system on the site and presentation. Artwork and generation prompts are in `assets/`. Garment lettering is a concept illustration, not production-ready font artwork.

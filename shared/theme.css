@@ -5,3 +5,7 @@ body{--night:#202321;--night-raised:#292e2a;--night-text:#f1e8d5;--night-line:#9
 
 /* Shared limit for wide-screen architectural mockups. */
 .store,.store-feature{width:100%;max-width:1280px;margin-inline:auto}
+
+@media screen{html[data-theme=dark] .cryptid-card{background:var(--night-raised);color:var(--night-text)}}
+
+.staff-showcase{padding:70px 6%;display:block}.staff-showcase>div{max-width:750px;margin:0 auto 45px;text-align:center}.staff-showcase h2{font-size:clamp(38px,4.6vw,68px);margin:15px 0 25px}.staff-showcase p{max-width:65ch;margin-inline:auto}.staff-showcase figure{margin:0;text-align:center}.staff-showcase img{display:block;width:100%;height:auto;max-height:850px;object-fit:contain;margin:auto}.staff-showcase figcaption{font:11px Arial;margin-top:25px}.mono .staff-showcase img{filter:grayscale(1)}@media(max-width:700px){.staff-showcase{padding:50px 6%}}@media print{.staff-showcase{break-inside:avoid}.staff-showcase img{max-height:180mm}}

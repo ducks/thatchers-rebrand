@@ -38,3 +38,5 @@ and prepare supplier-specific vector artwork with approved font outlines.
 ## Generated character artwork
 
 Each direction now uses an original generated raster illustration: a coffee-drinking sun, an expressive croissant, and two café regulars. Transparent masters and prompts are in `assets/`. Typography remains Kyroh. These are conceptual illustrations; one-color print requires production separation.
+
+Original generated cartoon staff illustrate the uniform system on the site and presentation. Artwork and generation prompts are in `assets/`. Garment lettering is a concept illustration, not production-ready font artwork.
